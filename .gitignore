@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pyright/
+build/
+dist/
+.reading-planner-preferences.json
+reading-plan.json
+scan.sqlite
+test-results/

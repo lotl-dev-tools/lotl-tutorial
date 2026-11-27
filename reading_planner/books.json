@@ -1,0 +1,56 @@
+[
+  {
+    "id": "clockwork-orchard",
+    "title": "The Clockwork Orchard",
+    "author": "Mara Vale",
+    "pages": 280,
+    "mood": "curious",
+    "topics": ["nature", "technology"],
+    "available": true
+  },
+  {
+    "id": "maps-of-quiet-places",
+    "title": "Maps of Quiet Places",
+    "author": "Ivo Reed",
+    "pages": 208,
+    "mood": "relaxed",
+    "topics": ["nature", "travel"],
+    "available": true
+  },
+  {
+    "id": "small-stars",
+    "title": "A Field Guide to Small Stars",
+    "author": "Nell Arun",
+    "pages": 192,
+    "mood": "curious",
+    "topics": ["science", "nature"],
+    "available": true
+  },
+  {
+    "id": "patient-machine",
+    "title": "The Patient Machine",
+    "author": "Soren Pike",
+    "pages": 352,
+    "mood": "focused",
+    "topics": ["history", "technology"],
+    "available": true
+  },
+  {
+    "id": "winter-letters",
+    "title": "Letters from a Long Winter",
+    "author": "Ada North",
+    "pages": 240,
+    "mood": "relaxed",
+    "topics": ["fiction", "history"],
+    "available": true
+  },
+  {
+    "id": "borrowed-tides",
+    "title": "Borrowed Tides",
+    "author": "Jon Bell",
+    "pages": 176,
+    "mood": "curious",
+    "topics": ["fiction", "travel"],
+    "available": false
+  }
+]
