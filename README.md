@@ -33,6 +33,8 @@ The project gives a LOTL walkthrough a compact set of honest examples:
 - `support/telemetry.py` isolates the exact call that the LOTL catalogue can tag
   as Support.
 - `application/create_plan.py` crosses those boundaries in one readable use case.
+- `__main__.py` has a small `run` coordinator that calls the use case and output
+  adapter without producing a value.
 
 The LOTL project catalogue and bundled walkthrough are intentionally maintained
 by the LOTL composition repository, rather than coupling this example to a
